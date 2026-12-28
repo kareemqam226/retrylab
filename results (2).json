@@ -1,0 +1,106 @@
+{
+  "server": {
+    "failure_rate": 0.3,
+    "requests": 600,
+    "workers": 20,
+    "note": "one local server per policy, fixed seed, 127.0.0.1"
+  },
+  "policies": [
+    {
+      "policy": "none",
+      "requests": 600,
+      "success_rate": 0.6817,
+      "attempts": 599,
+      "amplification": 0.998,
+      "median_latency_s": 0.0019,
+      "p95_latency_s": 0.0031,
+      "peak_requests_per_100ms": 317,
+      "avg_requests_per_100ms": 41.4,
+      "burst_ratio": 7.65,
+      "duration_s": 1.45
+    },
+    {
+      "policy": "fixed",
+      "requests": 600,
+      "success_rate": 0.9917,
+      "attempts": 849,
+      "amplification": 1.415,
+      "median_latency_s": 0.0009,
+      "p95_latency_s": 0.1038,
+      "peak_requests_per_100ms": 128,
+      "avg_requests_per_100ms": 82.2,
+      "burst_ratio": 1.56,
+      "duration_s": 1.03
+    },
+    {
+      "policy": "exponential",
+      "requests": 600,
+      "success_rate": 0.9933,
+      "attempts": 851,
+      "amplification": 1.418,
+      "median_latency_s": 0.0007,
+      "p95_latency_s": 0.1532,
+      "peak_requests_per_100ms": 112,
+      "avg_requests_per_100ms": 74.3,
+      "burst_ratio": 1.51,
+      "duration_s": 1.15
+    },
+    {
+      "policy": "exponential_jitter",
+      "requests": 600,
+      "success_rate": 0.9967,
+      "attempts": 854,
+      "amplification": 1.423,
+      "median_latency_s": 0.0006,
+      "p95_latency_s": 0.1093,
+      "peak_requests_per_100ms": 178,
+      "avg_requests_per_100ms": 75.3,
+      "burst_ratio": 2.36,
+      "duration_s": 1.13
+    }
+  ],
+  "failure_curve": [
+    {
+      "failure_rate": 0.05,
+      "policy": "none",
+      "success_rate": 0.9533,
+      "attempts": 599,
+      "amplification": 0.998
+    },
+    {
+      "failure_rate": 0.05,
+      "policy": "exponential_jitter",
+      "success_rate": 1.0,
+      "attempts": 627,
+      "amplification": 1.045
+    },
+    {
+      "failure_rate": 0.3,
+      "policy": "none",
+      "success_rate": 0.6817,
+      "attempts": 599,
+      "amplification": 0.998
+    },
+    {
+      "failure_rate": 0.3,
+      "policy": "exponential_jitter",
+      "success_rate": 0.9917,
+      "attempts": 849,
+      "amplification": 1.415
+    },
+    {
+      "failure_rate": 0.6,
+      "policy": "none",
+      "success_rate": 0.415,
+      "attempts": 599,
+      "amplification": 0.998
+    },
+    {
+      "failure_rate": 0.6,
+      "policy": "exponential_jitter",
+      "success_rate": 0.8817,
+      "attempts": 1289,
+      "amplification": 2.148
+    }
+  ]
+}
